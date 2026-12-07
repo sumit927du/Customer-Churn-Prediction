@@ -2,6 +2,12 @@
 
 An Artificial Neural Network (ANN)-based machine learning project that predicts customer churn in the banking sector. The project includes data analysis, model training, and an interactive Streamlit dashboard to estimate customer churn risk.
 
+
+## Dashboard Preview
+
+![Customer Churn Analytics Dashboard](screenshots/dashboard.png)
+
+
 ## Project Overview
 
 Customer churn occurs when customers stop using a company's products or services. Predicting churn helps businesses identify customers who may leave and take proactive steps to improve customer retention.
